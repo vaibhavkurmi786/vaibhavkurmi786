@@ -4,7 +4,7 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/vaibhavkurmi786?label=Follow&style=social)](https://github.com/vaibhavkurmi786)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?logo=linkedin&style=flat)](https://www.linkedin.com/in/vaibhav-kurmi)
-[![Portfolio](https://img.shields.io/badge/Portfolio-cch247.com%2Fapps%2F-orange?style=flat&logo=vercel)](https://www.crio.do/learn/portfolio/vaibhavkurmi786/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-orange?style=flat&logo=readthedocs)](https://www.crio.do/learn/portfolio/vaibhavkurmi786/)
 [![Email](https://img.shields.io/badge/Email-vaibhavkurmi786@gmail.com-red?style=flat&logo=gmail)](mailto:vaibhavkurmi786@gmail.com)
 
 ---
@@ -72,7 +72,7 @@ Frontend Developer with **1+ years of experience**, currently at **Madhya Infoso
 
 ## Connect with Me
 📬 Email: **vaibhavkurmi786@gmail.com**  
-🌐 Portfolio: [https://cch247.com/apps/](https://www.crio.do/learn/portfolio/vaibhavkurmi786/) 
+🌐 Portfolio: [https://www.crio.do/learn/portfolio/vaibhavkurmi786/](https://www.crio.do/learn/portfolio/vaibhavkurmi786/) 
 💼 LinkedIn: [linkedin.com/in/vaibhav-kurmi](https://www.linkedin.com/in/vaibhav-kurmi)  
 🧑‍💻 GitHub: [github.com/vaibhavkurmi786](https://github.com/vaibhavkurmi786)
 
